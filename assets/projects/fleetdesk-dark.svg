@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="FleetDesk — Transport operations" stroke-linecap="round" stroke-linejoin="round">
+<title>FleetDesk — Transport operations</title>
+<defs>
+<linearGradient id="base" x1=".28" y1="1" x2="1" y2="0">
+ <stop stop-color="#0B152B"/><stop offset=".58" stop-color="#172D59"/><stop offset="1" stop-color="#261E54"/>
+</linearGradient>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="-52" y1="-38" x2="54" y2="30">
+ <stop stop-color="#63E8F9"/><stop offset=".5" stop-color="#81ADFF"/><stop offset="1" stop-color="#B69CFF"/>
+</linearGradient>
+<radialGradient id="aura">
+ <stop stop-color="#81ADFF" stop-opacity=".26"/><stop offset="1" stop-color="#81ADFF" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#81ADFF" opacity="0.32"/></pattern><linearGradient id="panel" x1=".58" x2="1" y2=".2"><stop stop-color="#101A2B"/><stop offset="1" stop-color="#172D59" stop-opacity=".64"/></linearGradient></defs>
+<style>
+.small{display:none}
+@media(max-width:550px){.small{display:inline}.wide{display:none}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none!important}}
+</style>
+<rect x="0.6" y="0.6" width="798.8" height="198.8" rx="16" fill="url(#panel)" stroke="#303E55"/><path d="M755 39l17 -17M758 22h14v14" fill="none" stroke="#C4CDDC" stroke-width="2.3" /><g transform="translate(683 105)"><circle cx="0" cy="0" r="98" fill="url(#aura)" opacity="0.72"/><path d="M-58 40H22a19 19 0 0 0 0 -38H-22a19 19 0 0 1 0 -38H56" fill="none" stroke="#81ADFF" stroke-width="3" /><circle cx="-58" cy="40" r="14" fill="#63E8F9" opacity="0.16"/><circle cx="-58" cy="40" r="7" fill="#63E8F9" opacity="1"/><circle cx="-58" cy="40" r="3" fill="#101A2B" opacity="1"/><circle cx="0" cy="2" r="14" fill="#B69CFF" opacity="0.16"/><circle cx="0" cy="2" r="7" fill="#B69CFF" opacity="1"/><circle cx="0" cy="2" r="3" fill="#101A2B" opacity="1"/><circle cx="56" cy="-36" r="14" fill="#63E8F9" opacity="0.16"/><circle cx="56" cy="-36" r="7" fill="#63E8F9" opacity="1"/><circle cx="56" cy="-36" r="3" fill="#101A2B" opacity="1"/><path d="M-10 33l7 7 -7 7M7 -43l7 7 -7 7" fill="none" stroke="#63E8F9" stroke-width="3" /></g><g class="wide"><text x="26" y="34" fill="#B69CFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" font-weight="700" text-anchor="start">05  /  TRANSPORT OPERATIONS</text><text x="25" y="75" fill="#F0F6FC" font-family="Arial,Liberation Sans,sans-serif" font-size="34" font-weight="700" text-anchor="start">FleetDesk</text><text x="26" y="110" fill="#C4CDDC" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Reserve drivers and vehicles for deliveries.</text><text x="26" y="136" fill="#C4CDDC" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Track approvals, cancellations and trip history.</text><text x="26" y="174" fill="#81ADFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="17" font-weight="400" text-anchor="start">React · Node.js · Express · MongoDB</text></g><g class="small"><text x="26" y="53" fill="#B69CFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="32" font-weight="700" text-anchor="start">05</text><text x="88" y="54" fill="#F0F6FC" font-family="Arial,Liberation Sans,sans-serif" font-size="46" font-weight="700" text-anchor="start">FleetDesk</text><text x="26" y="99" fill="#C4CDDC" font-family="Arial,Liberation Sans,sans-serif" font-size="34" font-weight="400" text-anchor="start">Reserve drivers and vehicles</text><text x="26" y="135" fill="#C4CDDC" font-family="Arial,Liberation Sans,sans-serif" font-size="34" font-weight="400" text-anchor="start">from dispatch to delivery.</text><text x="26" y="178" fill="#81ADFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="30" font-weight="400" text-anchor="start">React · Express · MongoDB</text></g>
+</svg>

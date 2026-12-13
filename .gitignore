@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.zip
+.DS_Store
+
+/previews/
+/screenshots/
+/promt.txt
+.env
+.env.*
+*.pem
+*.key

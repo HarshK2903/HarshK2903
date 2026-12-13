@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="54" viewBox="0 0 800 54" role="img" aria-label="What if two people claim the last seat?" stroke-linecap="round" stroke-linejoin="round">
+<title>What if two people claim the last seat?</title>
+<defs></defs>
+<style>
+.small{display:none}
+@media(max-width:550px){.small{display:inline}.wide{display:none}}
+.line{opacity:0}.cursor{animation:blink 1.2s ease-in-out infinite alternate}@keyframes blink{to{opacity:.12}}
+@keyframes type0{
+  0%{opacity:1;transform:translateX(-702px)}
+  12.666666666666668% , 28.666666666666668%{opacity:1;transform:translateX(0)}
+  33.16666666666667%{opacity:1;transform:translateX(-702px)}
+  33.333333333333336%,100%{opacity:0;transform:translateX(-702px)}
+}
+.l0{animation:type0 24s steps(39,end) -24s infinite}
+
+@keyframes type1{
+  0%{opacity:1;transform:translateX(-648px)}
+  12.666666666666668% , 28.666666666666668%{opacity:1;transform:translateX(0)}
+  33.16666666666667%{opacity:1;transform:translateX(-648px)}
+  33.333333333333336%,100%{opacity:0;transform:translateX(-648px)}
+}
+.l1{animation:type1 24s steps(36,end) -16s infinite}
+
+@keyframes type2{
+  0%{opacity:1;transform:translateX(-684px)}
+  12.666666666666668% , 28.666666666666668%{opacity:1;transform:translateX(0)}
+  33.16666666666667%{opacity:1;transform:translateX(-684px)}
+  33.333333333333336%,100%{opacity:0;transform:translateX(-684px)}
+}
+.l2{animation:type2 24s steps(38,end) -8s infinite}
+@media(prefers-reduced-motion:reduce){.still{display:inline!important}}.still{display:none}@media(min-width:551px){.typing{transform:translateY(7px) scale(.74)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none!important}}
+</style>
+<g class="typing"><text x="4" y="37" fill="#63E8F9" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="32" font-weight="700" text-anchor="start">&gt;</text><g transform="translate(40 0)"><g class="motion"><clipPath id="reveal0"><rect class="l0" width="702" height="54"/></clipPath><g clip-path="url(#reveal0)"><text y="37" font-family="monospace" font-size="29" textLength="702" lengthAdjust="spacingAndGlyphs" fill="#81ADFF">What if two people claim the last seat?</text></g><g class="l0 line"><g class="cursor"><rect x="705" y="11" width="3" height="32" rx="1" fill="#B69CFF" stroke="none"/></g></g><clipPath id="reveal1"><rect class="l1" width="648" height="54"/></clipPath><g clip-path="url(#reveal1)"><text y="37" font-family="monospace" font-size="29" textLength="648" lengthAdjust="spacingAndGlyphs" fill="#81ADFF">Can two trips share the same driver?</text></g><g class="l1 line"><g class="cursor"><rect x="651" y="11" width="3" height="32" rx="1" fill="#B69CFF" stroke="none"/></g></g><clipPath id="reveal2"><rect class="l2" width="684" height="54"/></clipPath><g clip-path="url(#reveal2)"><text y="37" font-family="monospace" font-size="29" textLength="684" lengthAdjust="spacingAndGlyphs" fill="#81ADFF">What happens when a service goes down?</text></g><g class="l2 line"><g class="cursor"><rect x="687" y="11" width="3" height="32" rx="1" fill="#B69CFF" stroke="none"/></g></g></g><g class="still"><text x="0" y="37" fill="#81ADFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="29" font-weight="400" text-anchor="start">What if two people claim the last seat?</text></g></g></g>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "username": "HarshK2903",
+  "name": "Harsh Kumar",
+  "tagline": "Backend systems & full-stack applications",
+  "mobile_tagline": ["Backend systems &", "full-stack applications"],
+  "intro": [
+    "What if two people claim the last seat?",
+    "Can two trips share the same driver?",
+    "What happens when a service goes down?"
+  ],
+  "about": "I build APIs and web applications with Go, Python and TypeScript. I like problems where timing matters. In AKUS, two people can apply for the last seat at once. In FleetDesk, two dispatchers might try to book the same driver. Both cases call for rules that hold up when requests overlap.",
+  "education": "",
+  "location": "",
+  "goal": "",
+  "focus": [
+    ["FleetDesk", "fleetdesk/server/test/workflow.test.js", "Following a trip from dispatch to delivery, including when to release the driver and vehicle."],
+    ["AKUS", "akus/apps/api/tests/test_admission.py", "Testing what happens when seat transfers, withdrawals and new applications arrive together."]
+  ],
+  "contact": {"LinkedIn": "", "Email": "", "Portfolio": ""},
+  "tools": {
+    "Languages": {"go": "Go", "python": "Python", "typescript": "TypeScript", "javascript": "JavaScript"},
+    "Web & APIs": {"react": "React", "vite": "Vite", "tailwindcss": "Tailwind CSS", "fastapi": "FastAPI", "nodedotjs": "Node.js", "nestjs": "NestJS"},
+    "Data & tools": {"postgresql": "PostgreSQL", "mongodb": "MongoDB", "redis": "Redis", "docker": "Docker", "git": "Git"}
+  },
+  "projects": [
+    {
+      "repo": "akus", "name": "AKUS", "category": "Course allocation", "symbol": "seats",
+      "description": ["Manage NPTEL applications, reviews and seat transfers.", "Tests cover applicants competing for the last seat."],
+      "compact": ["Review NPTEL applications", "and manage seat transfers."],
+      "stack": "Python · FastAPI · PostgreSQL · React",
+      "short": "FastAPI · PostgreSQL · React"
+    },
+    {
+      "repo": "RL", "name": "Ratelimit", "category": "Traffic control", "symbol": "limit",
+      "description": ["Limit requests across HTTP and gRPC services.", "Check requests in batches and fall back to local limits."],
+      "compact": ["Limit API traffic and handle", "failures with fallback rules."],
+      "stack": "Go · gRPC · Protocol Buffers · HTTP",
+      "short": "Go · gRPC · HTTP"
+    },
+    {
+      "repo": "GeM", "name": "GemVerify", "category": "Tender review", "symbol": "scan",
+      "description": ["Check bid documents against tender requirements.", "A prototype using OCR and simulated public registries."],
+      "compact": ["Check bids against tenders", "using simulated registries."],
+      "stack": "Go · Python · React · gRPC · MinIO",
+      "short": "Python · Go · React · gRPC"
+    },
+    {
+      "repo": "ec-learnix", "name": "DocForge", "category": "Document processing", "symbol": "pages",
+      "description": ["Turn rough drafts into formatted documents.", "Background jobs report progress as each file is processed."],
+      "compact": ["Format drafts and track", "document processing jobs."],
+      "stack": "TypeScript · React · BullMQ · Redis",
+      "short": "TypeScript · BullMQ · Redis",
+      "demo": "https://ec-learnix-2.onrender.com/"
+    },
+    {
+      "repo": "fleetdesk", "name": "FleetDesk", "category": "Transport operations", "symbol": "route",
+      "description": ["Reserve drivers and vehicles for deliveries.", "Track approvals, cancellations and trip history."],
+      "compact": ["Reserve drivers and vehicles", "from dispatch to delivery."],
+      "stack": "React · Node.js · Express · MongoDB",
+      "short": "React · Express · MongoDB"
+    }
+  ]
+}

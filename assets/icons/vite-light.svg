@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="40" viewBox="0 0 92 40" role="img" aria-label="Vite" stroke-linecap="round" stroke-linejoin="round">
+<title>Vite</title>
+<defs></defs>
+<style>
+.small{display:none}
+@media(max-width:550px){.small{display:inline}.wide{display:none}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="91" height="39" rx="9" fill="#F9FBFF" stroke="#CFDDED"/><path transform="translate(10 9) scale(.92)" fill="#673EC3" d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/><text x="41" y="25" fill="#101B33" font-family="Arial,Liberation Sans,sans-serif" font-size="15" font-weight="600" text-anchor="start">Vite</text>
+</svg>

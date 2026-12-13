@@ -1,0 +1,38 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'HarshK2903/HarshK2903' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Generate both themes from one calendar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/activity.py
+      - name: Validate generated assets
+        run: python3 -B scripts/check.py
+      - name: Commit changed activity files
+        run: |
+          set -euo pipefail
+          git add -- assets/stats/calendar.json assets/stats/dashboard-{dark,light}.svg assets/animations/snake-{dark,light}.svg assets/animations/snake-still-{dark,light}.svg
+          if git diff --cached --quiet; then
+            echo "Activity is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile activity"
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"

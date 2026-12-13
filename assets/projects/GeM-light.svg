@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="GemVerify — Tender review" stroke-linecap="round" stroke-linejoin="round">
+<title>GemVerify — Tender review</title>
+<defs>
+<linearGradient id="base" x1=".28" y1="1" x2="1" y2="0">
+ <stop stop-color="#F4F8FF"/><stop offset=".58" stop-color="#DFEDFF"/><stop offset="1" stop-color="#E8E2FF"/>
+</linearGradient>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="-52" y1="-38" x2="54" y2="30">
+ <stop stop-color="#006F90"/><stop offset=".5" stop-color="#2056C5"/><stop offset="1" stop-color="#673EC3"/>
+</linearGradient>
+<radialGradient id="aura">
+ <stop stop-color="#2056C5" stop-opacity=".26"/><stop offset="1" stop-color="#2056C5" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#2056C5" opacity="0.32"/></pattern><linearGradient id="panel" x1=".58" x2="1" y2=".2"><stop stop-color="#F9FBFF"/><stop offset="1" stop-color="#DFEDFF" stop-opacity=".64"/></linearGradient></defs>
+<style>
+.small{display:none}
+@media(max-width:550px){.small{display:inline}.wide{display:none}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none!important}}
+</style>
+<rect x="0.6" y="0.6" width="798.8" height="198.8" rx="16" fill="url(#panel)" stroke="#CFDDED"/><path d="M755 39l17 -17M758 22h14v14" fill="none" stroke="#394960" stroke-width="2.3" /><g transform="translate(683 105)"><circle cx="0" cy="0" r="98" fill="url(#aura)" opacity="0.72"/><rect x="-35" y="-49" width="70" height="98" rx="7" fill="#F9FBFF" stroke="#2056C5"/><path d="M-54 -29v-15h13M41 -44h13v15M-54 29v15h13M41 44h13V29" fill="none" stroke="#673EC3" stroke-width="2.6" /><path d="M-21 -30H3M-21 -19H17M-21 -8H11" fill="none" stroke="#2056C5" stroke-width="3" /><path d="M-59 4H59" fill="none" stroke="#006F90" stroke-width="3" /><path d="M-10 25l8 8 16 -17" fill="none" stroke="#006F90" stroke-width="4" /></g><g class="wide"><text x="26" y="34" fill="#2056C5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" font-weight="700" text-anchor="start">03  /  TENDER REVIEW</text><text x="25" y="75" fill="#101B33" font-family="Arial,Liberation Sans,sans-serif" font-size="34" font-weight="700" text-anchor="start">GemVerify</text><text x="26" y="110" fill="#394960" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Check bid documents against tender requirements.</text><text x="26" y="136" fill="#394960" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">A prototype using OCR and simulated public registries.</text><text x="26" y="174" fill="#2056C5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="17" font-weight="400" text-anchor="start">Go · Python · React · gRPC · MinIO</text></g><g class="small"><text x="26" y="53" fill="#2056C5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="32" font-weight="700" text-anchor="start">03</text><text x="88" y="54" fill="#101B33" font-family="Arial,Liberation Sans,sans-serif" font-size="46" font-weight="700" text-anchor="start">GemVerify</text><text x="26" y="99" fill="#394960" font-family="Arial,Liberation Sans,sans-serif" font-size="34" font-weight="400" text-anchor="start">Check bids against tenders</text><text x="26" y="135" fill="#394960" font-family="Arial,Liberation Sans,sans-serif" font-size="34" font-weight="400" text-anchor="start">using simulated registries.</text><text x="26" y="178" fill="#2056C5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="30" font-weight="400" text-anchor="start">Python · Go · React · gRPC</text></g>
+</svg>
